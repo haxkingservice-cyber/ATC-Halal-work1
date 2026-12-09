@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080907">
+
+<title>ATC HALAL WORK | Official Community</title>
+<meta name="description" content="ATC Halal Work - Educational stock market insights, Islamic finance awareness and market updates. اے ٹی سی حلال ورک">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--gold:#e5bd68;
+--gold2:#f9e5a7;
+--black:#080907;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+background:var(--black);
+color:#f8f3e8;
+font-family:Georgia,'Times New Roman',serif;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:5;
+opacity:.15;
+background-image:
+radial-gradient(1px 1px at 20% 20%,#fff,transparent),
+radial-gradient(1px 1px at 80% 35%,#e5bd68,transparent),
+radial-gradient(2px 2px at 50% 70%,#fff,transparent);
+background-size:180px 180px;
+animation:stars 16s linear infinite;
+}
+
+@keyframes stars{
+from{background-position:0 0}
+to{background-position:180px 180px}
+}
+
+header{
+min-height:75px;
+padding:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-bottom:1px solid #b9984b30;
+position:relative;
+z-index:10;
+}
+
+.logo{
+color:var(--gold);
+letter-spacing:4px;
+font-size:19px;
+font-weight:bold;
+}
+
+.hero{
+min-height:85vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:65px 20px;
+position:relative;
+isolation:isolate;
+}
+
+.hero:before{
+content:"";
+position:absolute;
+inset:0;
+z-index:-2;
+background:
+linear-gradient(180deg,#08090738,#080907 96%),
+url("https://i.ibb.co/KcTjYJsP/atc-kaaba.webp")
+center 45%/cover no-repeat;
+animation:heroZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom{
+from{transform:scale(1)}
+to{transform:scale(1.07)}
+}
+
+.hero:after{
+content:"";
+position:absolute;
+inset:0;
+z-index:-1;
+background:linear-gradient(
+180deg,#08090730,#080907a8 65%,#080907
+);
+}
+
+.content{
+max-width:720px;
+animation:fadeUp 1.2s ease both;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.top-label{
+color:var(--gold2);
+letter-spacing:5px;
+font-size:11px;
+margin-bottom:12px;
+}
+
+.urdu{
+direction:rtl;
+font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;
+color:var(--gold2);
+line-height:2;
+}
+
+.top-urdu{
+font-size:17px;
+margin-bottom:25px;
+}
+
+h1{
+font-size:clamp(39px,8vw,75px);
+line-height:1.1;
+color:#fff8e8;
+font-weight:normal;
+text-shadow:0 3px 25px #000;
+}
+
+h1 span{
+color:var(--gold);
+display:block;
+margin-top:10px;
+}
+
+.heading-urdu{
+font-size:20px;
+margin-top:15px;
+}
+
+.gold-line{
+width:75px;
+height:2px;
+margin:28px auto;
+background:var(--gold);
+box-shadow:0 0 15px var(--gold);
+}
+
+.subtitle{
+color:#e4dac7;
+font-family:Arial,sans-serif;
+font-size:14px;
+line-height:1.9;
+max-width:530px;
+margin:auto;
+}
+
+.subtitle-urdu{
+font-size:17px;
+margin-top:8px;
+}
+
+.join{
+display:inline-block;
+margin-top:35px;
+padding:15px 40px;
+border-radius:4px;
+text-decoration:none;
+color:#171006;
+background:linear-gradient(
+120deg,#a97928,#f9e5a7,#c99a42,#f9e5a7
+);
+background-size:200% auto;
+font-family:Arial,sans-serif;
+font-size:13px;
+font-weight:bold;
+letter-spacing:2px;
+box-shadow:0 0 25px #d4aa5145;
+animation:goldGlow 3s ease-in-out infinite;
+transition:.3s;
+}
+
+.join .urdu{
+color:#171006;
+font-size:15px;
+font-weight:bold;
+}
+
+@keyframes goldGlow{
+0%,100%{box-shadow:0 0 12px #d4aa5130}
+50%{box-shadow:0 0 30px #e5bd6890}
+}
+
+.join:hover{
+transform:translateY(-4px);
+background-position:right center;
+}
+
+.small-note{
+margin-top:17px;
+color:#c7bda9;
+font:11px Arial,sans-serif;
+letter-spacing:1px;
+}
+
+.small-note-urdu{
+font-size:15px;
+margin-top:8px;
+}
+
+.section{
+padding:65px 22px;
+text-align:center;
+max-width:850px;
+margin:auto;
+}
+
+.section h2{
+font-weight:normal;
+font-size:29px;
+color:var(--gold);
+margin-bottom:8px;
+}
+
+.section-title-urdu{
+font-size:21px;
+margin-bottom:20px;
+}
+
+.section p{
+font:14px/2 Arial,sans-serif;
+color:#c9c2b4;
+}
+
+.section .para-urdu{
+font-size:16px;
+margin-top:7px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+margin-top:32px;
+}
+
+.feature{
+padding:25px 12px;
+border:1px solid #c9a45a45;
+background:linear-gradient(145deg,#17160f,#0b0c09);
+border-radius:8px;
+transition:.3s;
+}
+
+.feature:hover{
+border-color:var(--gold);
+transform:translateY(-5px);
+}
+
+.symbol{
+font-size:24px;
+color:var(--gold);
+margin-bottom:12px;
+}
+
+.feature h3{
+font-size:15px;
+font-weight:normal;
+color:#f5dfaa;
+margin-bottom:5px;
+}
+
+.feature .urdu{
+font-size:17px;
+margin-bottom:10px;
+}
+
+.feature p{
+font-size:12px;
+line-height:1.7;
+}
+
+.feature .description-urdu{
+font-size:15px;
+margin-top:5px;
+}
+
+.disclaimer{
+margin:20px auto 55px;
+max-width:800px;
+padding:22px;
+border:1px solid #b9984b40;
+border-radius:8px;
+background:#12120d;
+text-align:left;
+}
+
+.disclaimer h3{
+color:var(--gold);
+font-size:17px;
+margin-bottom:5px;
+}
+
+.disclaimer .urdu{
+font-size:18px;
+margin-bottom:15px;
+}
+
+.disclaimer p{
+font:12px/1.9 Arial,sans-serif;
+color:#c3bba9;
+}
+
+.disclaimer .disclaimer-urdu{
+font-size:16px;
+line-height:2.1;
+text-align:right;
+direction:rtl;
+font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;
+margin-top:12px;
+}
+
+footer{
+text-align:center;
+padding:25px 15px;
+border-top:1px solid #b9984b30;
+color:#938875;
+font:11px/2 Arial,sans-serif;
+}
+
+footer .urdu{
+font-size:15px;
+}
+
+footer a{
+color:var(--gold);
+text-decoration:none;
+}
+
+@media(max-width:600px){
+.hero{min-height:78vh}
+.features{grid-template-columns:1fr}
+.feature{padding:22px}
+.logo{font-size:16px}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{
+animation:none!important;
+scroll-behavior:auto!important;
+transition:none!important;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ATC HALAL WORK</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="content">
+
+<div class="top-label">WELCOME TO ATC HALAL WORK</div>
+<div class="urdu top-urdu">اے ٹی سی حلال ورک میں خوش آمدید</div>
+
+<h1>
+Faith & Knowledge
+<span>With Market Awareness</span>
+</h1>
+
+<div class="urdu heading-urdu">
+ایمان اور علم، مارکیٹ کی آگاہی کے ساتھ
+</div>
+
+<div class="gold-line"></div>
+
+<p class="subtitle">
+Explore educational stock market insights,
+market updates and financial awareness
+through our Telegram community.
+</p>
+
+<p class="urdu subtitle-urdu">
+ہماری ٹیلیگرام کمیونٹی کے ذریعے اسٹاک مارکیٹ کی تعلیمی معلومات،
+مارکیٹ اپ ڈیٹس اور مالیاتی آگاہی حاصل کریں۔
+</p>
+
+<a class="join"
+href="https://t.me/+K1LR9lbSSAkzOGE9"
+target="_blank"
+rel="noopener noreferrer">
+✦ &nbsp; JOIN NOW &nbsp; ✦
+<br>
+<span class="urdu">ابھی شامل ہوں</span>
+</a>
+
+<div class="small-note">
+KNOWLEDGE • AWARENESS • RESPONSIBILITY
+</div>
+
+<div class="urdu small-note-urdu">
+علم • آگاہی • ذمہ داری
+</div>
+
+</div>
+</section>
+
+<section class="section">
+
+<h2>Our Community</h2>
+<div class="urdu section-title-urdu">ہماری کمیونٹی</div>
+
+<p>
+ATC HALAL WORK is a community focused on
+educational market information and financial
+awareness. Explore market-related knowledge
+and make informed decisions independently.
+</p>
+
+<p class="urdu para-urdu">
+اے ٹی سی حلال ورک مارکیٹ کی تعلیمی معلومات اور مالیاتی آگاہی
+پر توجہ دینے والی ایک کمیونٹی ہے۔ مارکیٹ سے متعلق معلومات
+حاصل کریں اور اپنی تحقیق کے بعد فیصلے کریں۔
+</p>
+
+<div class="features">
+
+<div class="feature">
+<div class="symbol">✧</div>
+<h3>Market Education</h3>
+<div class="urdu">مارکیٹ کی تعلیم</div>
+<p>Learn about market concepts and financial awareness.</p>
+<p class="urdu description-urdu">
+مارکیٹ کے بنیادی تصورات اور مالیاتی آگاہی سیکھیں۔
+</p>
+</div>
+
+<div class="feature">
+<div class="symbol">☾</div>
+<h3>Halal Awareness</h3>
+<div class="urdu">حلال آگاہی</div>
+<p>Explore Islamic finance awareness and Shariah-related considerations.</p>
+<p class="urdu description-urdu">
+اسلامی مالیات اور شرعی اصولوں سے متعلق آگاہی حاصل کریں۔
+</p>
+</div>
+
+<div class="feature">
+<div class="symbol">◇</div>
+<h3>Market Updates</h3>
+<div class="urdu">مارکیٹ کی تازہ معلومات</div>
+<p>Access educational market-related information.</p>
+<p class="urdu description-urdu">
+مارکیٹ سے متعلق تعلیمی معلومات حاصل کریں۔
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" style="padding-top:0">
+
+<div class="disclaimer">
+
+<h3>Important Disclaimer</h3>
+<div class="urdu">اہم وضاحت</div>
+
+<p>
+ATC HALAL WORK provides educational and
+informational content only. Nothing on this
+website or in the community should be treated
+as personalized financial, investment or
+religious advice.
+<br><br>
+Stock market investments are subject to market
+risks, including possible loss of capital.
+No profits or returns are guaranteed.
+Always conduct independent research and consult
+a qualified financial professional before
+making investment decisions.
+<br><br>
+References to Halal or Shariah awareness do not
+represent a certification or endorsement by
+a religious authority. Verify compliance independently.
+</p>
+
+<p class="urdu disclaimer-urdu">
+اے ٹی سی حلال ورک صرف تعلیمی اور معلوماتی مواد فراہم کرتا ہے۔
+اس ویب سائٹ یا کمیونٹی میں موجود کسی بھی معلومات کو ذاتی
+مالیاتی، سرمایہ کاری یا مذہبی مشورہ نہ سمجھا جائے۔
+<br><br>
+اسٹاک مارکیٹ میں سرمایہ کاری مارکیٹ کے خطرات کے تابع ہے
+اور اس میں اصل سرمایہ ضائع ہونے کا امکان بھی موجود ہے۔
+کسی منافع یا ریٹرن کی ضمانت نہیں دی جاتی۔
+سرمایہ کاری کا فیصلہ کرنے سے پہلے اپنی تحقیق کریں
+اور کسی مستند مالیاتی ماہر سے مشورہ لیں۔
+<br><br>
+حلال یا شرعی آگاہی سے متعلق معلومات کسی مذہبی ادارے کی
+سرٹیفیکیشن یا توثیق نہیں ہیں۔ شرعی مطابقت کی آزادانہ تصدیق کریں۔
+</p>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 ATC HALAL WORK. All Rights Reserved.</p>
+<p class="urdu">تمام حقوق محفوظ ہیں</p>
+<p>Educational & Informational Community</p>
+<p class="urdu">تعلیمی اور معلوماتی کمیونٹی</p>
+
+<p>
+<a href="https://t.me/+K1LR9lbSSAkzOGE9"
+target="_blank" rel="noopener noreferrer">
+Telegram Community
+</a>
+</p>
+
+</footer>
+
+</body>
+  </html>
